@@ -1,9 +1,16 @@
 ﻿git version 2.51.2.windows.1
-Starting Python ...
+Python 3.14.7
+cmake : CMake Error: CMAKE_GENERATOR was set but the specified generator doesn't exist. Using CMake default.
+строка:3 знак:5
++     cmake --version | Select-Object -First 1
++     ~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (CMake Error: CM... CMake default.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
 cmake version 4.4.3
-GNU Make 3.81
+GNU Make 4.2.1
 arm-none-eabi-gcc.exe (GNU Arm Embedded Toolchain 10-2020-q4-major) 10.2.1 20201103 (release)
-code 1.139.1
+code 1.148.0
 picotool v2.3.0 (Windows, GNU-16.1.0, Release)
-pico-sdk 2.3.0
-PICO_SDK_PATH=C:\Repo\pico-sdk
+pico-sdk 2.3.1
+PICO_SDK_PATH=C:\Repositories\pico\pico-sdk
