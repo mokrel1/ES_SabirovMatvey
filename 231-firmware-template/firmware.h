@@ -4,4 +4,4 @@
 #define FIRMWARE_VERSION "1.0.0"
 
 #define FIRMWARE_PROJECT "231-firmware-template"
-#define FIRMWARE_REPO "https://github.com/mokrel1/ES_SabirovMatvey"
+#define FIRMWARE_REPO "https://github.com/notqpe/es-student"
