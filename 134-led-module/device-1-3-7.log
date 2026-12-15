@@ -3,12 +3,12 @@
 устройство: 2e8a:000a
 серийный номер: 5303284720836B1C
 порт: COM9
-начало: 2026-12-15T10:13:42
+начало: 2026-12-15T10:31:32
    0.000 --> i
-   0.007 <-- dbg main:79 got i
-   0.007 <-- project: 134-led-module
-   0.008 <-- repo: https://github.com/notqpe/es-student
-   0.008 <-- board: pico
-   0.008 <-- serial: 5035586062A07A9F
-   0.009 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   0.020 <-- dbg main:79 got i
+   0.021 <-- project: 211-command-usb
+   0.023 <-- repo: https://github.com/mokrel1/ES_SabirovMatvey
+   0.023 <-- board: pico
+   0.025 <-- serial: 5303284720836B1C
+   0.027 <-- chip: manufacturer 0x927, part 0x0002, revision 2
 итог: принято строк 6
