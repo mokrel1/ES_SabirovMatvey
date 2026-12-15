@@ -1,0 +1,32 @@
+задание: 2.1.2
+проект: 211-command-usb
+устройство: 2e8a:000a
+серийный номер: 5303284720836B1C
+порт: COM9
+начало: 2026-12-15T10:45:52
+   0.000 --> enable
+   0.139 <-- enable
+   0.139 <-- dbg read_line:96 got enable
+   0.140 <-- inf cmd_enable:30 led on
+   2.143 --> disable
+   2.300 <-- disable
+   2.300 <-- dbg read_line:96 got disable
+   2.301 <-- inf cmd_disable:36 led off
+   4.303 --> info
+   4.401 <-- info
+   4.401 <-- dbg read_line:96 got info
+   4.402 <-- project: 211-command-usb
+   4.403 <-- repo: https://github.com/mokrel1/ES_SabirovMatvey
+   4.403 <-- board: pico
+   4.403 <-- serial: 5303284720836B1C
+   4.404 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   4.404 <-- pico-sdk: 2.3.0
+   6.407 --> ping
+   6.503 <-- ping
+   6.503 <-- dbg read_line:96 got ping
+   6.503 <-- pong
+   8.507 --> nosuchcommand
+   8.783 <-- nosuchcommand
+   8.784 <-- dbg read_line:96 got nosuchcommand
+   8.785 <-- err handle_command:77 unknown command: nosuchcommand
+итог: отправлено команд 5, принято строк 20
