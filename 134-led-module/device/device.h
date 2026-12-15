@@ -4,7 +4,7 @@
 #define FIRMWARE_VERSION "1.0.0"
 
 #define DEVICE_PROJECT "211-command-usb"
-#define DEVICE_REPO "https://github.com/notqpe/es-student"
+#define DEVICE_REPO "https://github.com/mokrel1/ES_SabirovMatvey"
 
 #ifndef DEVICE_BOARD
 #define DEVICE_BOARD "unknown"
